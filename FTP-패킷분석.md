@@ -1,20 +1,18 @@
 [ SECURITY 네트워크 패킷 포렌식 -최경철- ]을 참고하였습니다.
 
-![](<a href="https://imgur.com/tHpRYW7"><img src="https://i.imgur.com/tHpRYW7.png" title="source: imgur.com" /></a>)
-
+<a href="https://imgur.com/tHpRYW7"><img src="https://i.imgur.com/tHpRYW7.png" title="source: imgur.com" /></a>
 어떤 IP에서 어떤 대상으로 접속했는지에 대한 전체정보를 보기 위해 [Statistics]의 [Conversations]을 클릭하여 상단 메뉴의 [TCP]를 확인하여 세션에 대한 정보를 확인한다.
 
 해당 세션의 Port B가 21번(FTP)인 라인을 선택하여 [Apply as Filter]의 [Selected]의 [A<->B]를 선택한다. 
 
-![](https://imgur.com/3E3sw7W)
+<a href="https://imgur.com/3E3sw7W"><img src="https://i.imgur.com/3E3sw7W.png" title="source: imgur.com" /></a>
 
 해당 패킷의 이더넷 헤더를 살펴보면 목적지의 MAC 주소(Destination)과 송신지의 MAC 주소(Source)를 확인 할 수 있으며, IPv4 헤더에서는 헤더길이 정보(Header Length) 및 패킷소속 고유번호(Identification), Fragment Offset(조각의 순서), 패킷의 분할 유무를 알수 있는 Flag값과 패킷수명 최대홉수(TTL; Time to live), 헤더의 오류검증 정보(Header Checksum), Source(송신자 IP), Destination(수신자 IP)를 확인 할 수 있다.
 
-![](https://imgur.com/TkGI5cJ)
+<a href="https://imgur.com/TkGI5cJ"><img src="https://i.imgur.com/TkGI5cJ.png" title="source: imgur.com" /></a>
 
 TCP 헤더에서는 송신자의 포트번호(Source Port), 수신자의 포트번호(Destination Port)와 순서를 나타내는 번호 Sequence Number, 다음에 수신할 데이터번호를 셋팅하는 Acknowledge Number(Sequence Number가 0이기 때문에 해당 패킷은 값이 없음), 헤더의 길이를 확인 할 수 있다.
 
-![](https://imgur.com/3ZIelte)
-![](https://imgur.com/gwUYYoT)
+<a href="https://imgur.com/3ZIelte"><img src="https://i.imgur.com/3ZIelte.png" title="source: imgur.com" /></a>
 
 해당 필드에 포함된 FTP 관련 인증과 데이터전송정보를 파악하는 방법 중 [Follow TCP Stream] 명령어를 이용하는 방법이 있다. 이 방법을 사용하면 여러 패킷에 포한된 정보를 수집하여 FTP 인증에 사용하는 정보 및 명령어 등을 1개의 화면에서 보여준다.
