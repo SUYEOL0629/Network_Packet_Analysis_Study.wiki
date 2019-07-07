@@ -1,6 +1,7 @@
 [ SECURITY 네트워크 패킷 포렌식 -최경철- ]을 참고하였습니다.
 
-![](https://imgur.com/tHpRYW7)
+![](<a href="https://imgur.com/tHpRYW7"><img src="https://i.imgur.com/tHpRYW7.png" title="source: imgur.com" /></a>)
+
 어떤 IP에서 어떤 대상으로 접속했는지에 대한 전체정보를 보기 위해 [Statistics]의 [Conversations]을 클릭하여 상단 메뉴의 [TCP]를 확인하여 세션에 대한 정보를 확인한다.
 
 해당 세션의 Port B가 21번(FTP)인 라인을 선택하여 [Apply as Filter]의 [Selected]의 [A<->B]를 선택한다. 
