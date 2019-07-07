@@ -1,5 +1,9 @@
 [ SECURITY 네트워크 패킷 포렌식 -최경철- ]을 참고하였습니다.
 
+FTP의 통신 방식은 접속 시 서버배너정보가 리턴되고, 접속 계정을 요구하는 User : 프롬프트가 떨어진다. 사용자는 계정을 입력하고 마찬가지고 패스워드를 요구하는 프롬프트가 떨어지고, 다시 입력하고 접속 프로프트가 떨어진다.
+
+아래 실습에서는 FTP관련 Packet을 분석한다.
+
 <a href="https://imgur.com/tHpRYW7"><img src="https://i.imgur.com/tHpRYW7.png" title="source: imgur.com" /></a>
 어떤 IP에서 어떤 대상으로 접속했는지에 대한 전체정보를 보기 위해 [Statistics]의 [Conversations]을 클릭하여 상단 메뉴의 [TCP]를 확인하여 세션에 대한 정보를 확인한다.
 
