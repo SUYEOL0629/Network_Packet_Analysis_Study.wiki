@@ -12,23 +12,23 @@ TELNET의 통신방식은 아래와 같다.
 
 해당 .PCAP 파일을 오픈 후, 어떤 프로토콜이 있는지 확인한다.
 
-<a href="https://imgur.com/N16tSrs"><img src="https://i.imgur.com/N16tSrs.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/dvS3Pip"><img src="https://i.imgur.com/dvS3Pip.png" title="source: imgur.com" /></a>
 
 TELNET의 PORT는 23번이며 TELNET 프로토콜을 이용하여 통신하였단 것을 확인 할 수 있다.
 
-<a href="https://imgur.com/GUWdwS1"><img src="https://i.imgur.com/GUWdwS1.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/x9ZDB6Z"><img src="https://i.imgur.com/x9ZDB6Z.png" title="source: imgur.com" /></a>
 
 192.168.0.2 에서 19.168.0.1 23번 포트로 요청하였으며 이에 대해서 다시 응답,연결 하였으며 이에대해 다시 응답 한 것을 보아 3 Way Handshaking이 이루어 졌다. 세션이 연결되었다 확인 할 수 있다.
 
-<a href="https://imgur.com/UmrziVJ"><img src="https://i.imgur.com/UmrziVJ.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/te1Su60"><img src="https://i.imgur.com/te1Su60.png" title="source: imgur.com" /></a>
 
 또한 269~272번 라인을 살펴보면 TELNET 프로토콜을 종료하기 위해 서로 통신한 패킷을 확인 할 수있다. 정상적으로 세션이 종료될 때에 통신을 먼저 시작한 쪽에서 먼저 FIN+ACK 방식을 통해 요청하며 상호간 합의하는 식으로 통신종료를 하게된다.
 
 와이어샤크의 관련패킷을 조합하여 관련내용을 제공하는 [Follow Stream] 기능을 사용하여 살펴본다.
 
-<a href="https://imgur.com/YLhiWR7"><img src="https://i.imgur.com/YLhiWR7.png" title="source: imgur.com" /></a>
-<a href="https://imgur.com/xXpAmM4"><img src="https://i.imgur.com/xXpAmM4.png" title="source: imgur.com" /></a>
-<a href="https://imgur.com/0CbGvh4"><img src="https://i.imgur.com/0CbGvh4.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/45Djqsw"><img src="https://i.imgur.com/45Djqsw.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/uEobLiI"><img src="https://i.imgur.com/uEobLiI.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/EHSqkuA"><img src="https://i.imgur.com/EHSqkuA.png" title="source: imgur.com" /></a>
 
 관련 패킷을 살펴본 결과, echo 현상으로 1개의 문자열이 2개로 보이고 있다.
 
