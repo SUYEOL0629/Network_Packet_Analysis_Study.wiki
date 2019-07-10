@@ -14,6 +14,7 @@ TCP 프로토콜은 상대방에게 정확하게 데이터를 전달할 수 있�
 1-1. Port 25, SMTP 포트
 
 <a href="https://imgur.com/IO2gXc7"><img src="https://i.imgur.com/IO2gXc7.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/lBck4yL"><img src="https://i.imgur.com/lBck4yL.png" title="source: imgur.com" /></a>
 
 [Follow Stream]을 확이해 보면 "220 Welcome trinitsoft"라는 문자열을 확인 할 수 있으며, 해당 세션에 대한 필터링을 적용하면 TCP 3-way handshaking (세션연결) 이후 즉시 세션해제 과정이 수행되는 것을 확인 할 수 있다.
 
