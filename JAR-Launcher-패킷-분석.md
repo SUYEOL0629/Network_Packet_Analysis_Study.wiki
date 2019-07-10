@@ -1,3 +1,4 @@
+[ SECURITY 네트워크 패킷 포렌식 -최경철- ]을 참고하였습니다.
 
 1. 전체 접속 현황
 
@@ -54,7 +55,9 @@ GET 메소드로 calc.jar 파일을 요청하고 있으나, 서버측에서 304�
 해당 세션을 분석하면 크게 3개의 부분으로 구분된다.
 
 (1) calc.jar를 요청한다.
+
 (2) 해당 요청에 대한 응답으로 200번을 회신했으므로 정상적으로 사용자에게 calc.jar를 다운 받았을 것이다.
+
 (3) File Magic Number, PK Calc.jar 파일이 포함되어 있다.
 
 <a href="https://imgur.com/w7wkWsM"><img src="https://i.imgur.com/w7wkWsM.png" title="source: imgur.com" /></a>
